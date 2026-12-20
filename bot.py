@@ -1151,6 +1151,6 @@ hosgeldin.kur(bot)
 token = os.getenv("TOKEN")
 print("TOKEN VAR MI:", token is not None)
 print("TOKEN UZUNLUK:", len(token) if token else 0)
-print("GİZLİ KARAKTER VAR MI:", token != token.strip() if token else "YOK")")
+print("GİZLİ KARAKTER VAR MI:", token != token.strip() if token else "YOK")
 
 bot.run(token.strip())
